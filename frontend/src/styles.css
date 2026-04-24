@@ -1,0 +1,330 @@
+:root {
+  color: #202124;
+  background: #f6f2ec;
+  font-family: Inter, "Microsoft YaHei", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding-bottom: 78px;
+}
+
+.topbar {
+  background: #2f5d50;
+  color: #fff;
+  padding: 22px 18px 18px;
+}
+
+.topbar h1 {
+  margin: 4px 0 0;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #d4eadf;
+  font-size: 13px;
+}
+
+.page {
+  width: min(860px, 100%);
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.screen {
+  display: grid;
+  gap: 16px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.section-title p {
+  margin: 3px 0 0;
+  color: #68706b;
+  font-size: 13px;
+}
+
+.form-stack,
+.item-list {
+  display: grid;
+  gap: 12px;
+}
+
+label,
+.field-label {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  color: #414741;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #d8d1c8;
+  border-radius: 8px;
+  background: #fffdf9;
+  color: #202124;
+  padding: 12px;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.inline-fields {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  border: 1px solid #cfd8d3;
+  border-radius: 999px;
+  background: #fffdf9;
+  color: #35443e;
+  min-height: 40px;
+  padding: 0 14px;
+}
+
+.chip.selected {
+  border-color: #2f5d50;
+  background: #dcebe3;
+  color: #1f483c;
+}
+
+.primary-button,
+.secondary-button {
+  border: 0;
+  border-radius: 8px;
+  min-height: 46px;
+  padding: 0 16px;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: #2f5d50;
+  color: #fff;
+}
+
+.primary-button:disabled {
+  background: #94a39c;
+}
+
+.secondary-button {
+  background: #e5ded4;
+  color: #273c35;
+}
+
+.secondary-button.small,
+.service-record button {
+  min-height: 34px;
+  padding: 0 10px;
+  font-size: 13px;
+}
+
+.select-card,
+.record-card,
+.metric-card,
+.ranking {
+  border: 1px solid #e0d9ce;
+  border-radius: 8px;
+  background: #fffdf9;
+  padding: 14px;
+}
+
+.select-card {
+  display: flex;
+  grid-template-columns: auto 1fr;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.select-card input {
+  width: auto;
+  margin-top: 3px;
+}
+
+.select-card small,
+.record-card small {
+  display: block;
+  margin-top: 4px;
+  color: #72766f;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.record-card {
+  display: grid;
+  gap: 12px;
+}
+
+.record-card.compact {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.service-record {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+}
+
+.service-record button {
+  border: 0;
+  border-radius: 8px;
+  background: #2f5d50;
+  color: white;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #e0d9ce;
+  border-radius: 8px;
+  background: #fffdf9;
+  padding: 14px;
+}
+
+.rating-text,
+.success-text,
+.danger-text {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.success-text {
+  color: #1f6b4c;
+}
+
+.danger-text {
+  color: #b43c37;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.metric-card {
+  display: grid;
+  gap: 8px;
+}
+
+.metric-card span {
+  color: #68706b;
+  font-size: 13px;
+}
+
+.metric-card strong {
+  font-size: 26px;
+}
+
+.ranking h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.ranking-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid #eee6db;
+}
+
+.empty-state {
+  margin: 0;
+  border: 1px dashed #d3c9bd;
+  border-radius: 8px;
+  padding: 18px;
+  color: #74786f;
+  text-align: center;
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid #ddd4c8;
+  background: #fffdf9;
+  padding: 7px 8px 10px;
+}
+
+.nav-item {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  border: 0;
+  background: transparent;
+  color: #69716c;
+  font-size: 12px;
+}
+
+.nav-item.active {
+  color: #2f5d50;
+  font-weight: 700;
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding: 14px;
+  }
+
+  .inline-fields,
+  .service-record,
+  .record-card.compact {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar h1 {
+    font-size: 20px;
+  }
+}
